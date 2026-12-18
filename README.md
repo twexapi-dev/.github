@@ -23,10 +23,10 @@ Public GitHub profile and community defaults for TwexAPI APIs, SDKs, docs, and a
 
 | Task | Start here |
 | --- | --- |
-| Search public posts through an API | [Advanced search by page](https://docs.twexapi.io/api-reference/search-endpoints/advanced-twitter-search-by-page.md) |
-| Paginate followers | [Followers by page](https://docs.twexapi.io/api-reference/followers-&-following-endpoints/get-followers-by-page.md) |
+| Search public posts through an API | [Advanced search by page](https://docs.twexapi.io/api-reference/search-endpoints/get-data-page-twitter-advanced-search-page-post) · [Twitter Search API guide](https://twexapi.io/twitter-search-api) |
+| Paginate followers | [Followers by page](https://docs.twexapi.io/api-reference/followers-following-endpoints/get-followers-cursor-apiendpoint-twitter-followers-page-post) · [Twitter Followers API guide](https://twexapi.io/twitter-followers-api) |
+| Connect an AI agent via MCP | [X MCP Server guide](https://twexapi.io/twitter-mcp-server) · [Agent integrations](profile/README.md#agent-and-workflow-integrations) |
 | Choose an SDK | [SDK directory](profile/README.md#sdks) |
-| Connect an AI agent | [Agent integrations](profile/README.md#agent-and-workflow-integrations) |
 | Review OpenSSF evidence | [OpenSSF evidence register](OPENSSF.md) |
 
 TwexAPI is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.

@@ -10,8 +10,8 @@ const HTTP_METHODS = new Set(["delete", "get", "head", "options", "patch", "post
 const INDEPENDENCE_NOTICE =
   'TwexAPI is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.';
 const STALE_PUBLIC_COPY = [
-  /\badvanced-search-page\b/u,
-  /\bfollowers-page\b/u,
+  /\/advanced-search-page\b/u,
+  /\/followers-page\b/u,
   /api-reference\/tweets\/tweet-detail\b/u,
   /\bwebhook delivery\b/iu,
   /\bWOEID trends\b/iu,

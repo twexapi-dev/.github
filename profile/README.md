@@ -15,23 +15,23 @@ Access structured public social data through REST, SDKs, MCP, CLI tools, and int
 
 ## Start
 
-1. Read the [API overview](https://docs.twexapi.io/index.md).
-2. Create an API key in the [TwexAPI dashboard](https://twexapi.io/dashboard).
+1. Read the [API overview](https://docs.twexapi.io/).
+2. Create an API key in the [TwexAPI dashboard](https://twexapi.io/dashboard) (20,000 free Credits on signup).
 3. Pick an SDK or integration below.
-4. Use the [MCP guide](https://docs.twexapi.io/mcp/overview.md) for agents.
+4. Connect Claude, Cursor, ChatGPT, or Codex via the [X (Twitter) MCP Server](https://twexapi.io/twitter-mcp-server) (`https://api.twexapi.io/mcp`, [MCP setup docs](https://docs.twexapi.io/mcp/overview)).
 
 ## Choose a Task
 
-| Task | Start here |
-| --- | --- |
-| Search public posts through an API | [Advanced search by page](https://docs.twexapi.io/api-reference/search-endpoints/advanced-twitter-search-by-page.md) |
-| Read one public post | [Tweet detail](https://docs.twexapi.io/api-reference/tweets-endpoints/get-tweet-detail-v2.md) |
-| Look up a profile | [User about](https://docs.twexapi.io/api-reference/twitter-user-about-endpoints/get-twitter-user-about-by-screen-name.md) |
-| Read a user timeline | [Timeline page](https://docs.twexapi.io/api-reference/timeline-endpoints/get-user-timeline-by-page.md) |
-| Paginate followers | [Followers by page](https://docs.twexapi.io/api-reference/followers-&-following-endpoints/get-followers-by-page.md) |
-| Read trending public posts | [Global trending tweets](https://docs.twexapi.io/api-reference/trending-endpoints/get-global-trending-tweets.md) |
-| Compare API options | [Documentation home](https://docs.twexapi.io/index.md) |
-| Connect an AI agent safely | [TwexAPI Skills hub](https://github.com/twexapi-dev/x-api-scraper) |
+| Task | API Reference | Guide & Pricing |
+| --- | --- | --- |
+| Search public posts through an API | [Advanced search by page](https://docs.twexapi.io/api-reference/search-endpoints/get-data-page-twitter-advanced-search-page-post) | [Twitter Search API](https://twexapi.io/twitter-search-api) |
+| Read one public post | [Tweet detail (v2)](https://docs.twexapi.io/api-reference/tweets-endpoints/tweet-detail-v2-api-v2-tweet-detail-post) | [Twitter Scraper API](https://twexapi.io/twitter-scraper) |
+| Look up a profile | [User about](https://docs.twexapi.io/api-reference/twitter-user-about-endpoints/get-twitter-user-about-by-screen-name-api-twitter-screen-name-about-get) | [Twitter Scraper API](https://twexapi.io/twitter-scraper) |
+| Read a user timeline | [Timeline page](https://docs.twexapi.io/api-reference/timeline-endpoints/get-user-timeline-page-api-twitter-screen-name-timeline-page-post) | [Twitter Scraper API](https://twexapi.io/twitter-scraper) |
+| Paginate followers & following | [Followers by page](https://docs.twexapi.io/api-reference/followers-following-endpoints/get-followers-cursor-apiendpoint-twitter-followers-page-post) | [Twitter Followers API](https://twexapi.io/twitter-followers-api) |
+| Read trending public posts | [Global trending tweets](https://docs.twexapi.io/api-reference/trending-endpoints/get-global-trending-tweets-api-twitter-global-trending-tweets-get) | [Twitter Trends API](https://twexapi.io/twitter-trends-api) |
+| Compare X API pricing & alternatives | [Feature comparison](https://docs.twexapi.io/comparison) | [X API Pricing Calculator](https://twexapi.io/x-api-pricing) & [Alternatives](https://twexapi.io/twitter-api-alternatives) |
+| Connect an AI agent via MCP | [MCP Server docs](https://docs.twexapi.io/mcp/overview) | [X MCP Server guide](https://twexapi.io/twitter-mcp-server) & [Skills hub](https://github.com/twexapi-dev/x-api-scraper) |
 
 ## SDKs
 
